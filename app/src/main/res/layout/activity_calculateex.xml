@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <TextView
+        android:id="@+id/t1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="150dp"
+        android:text="Calculate"
+        android:textAlignment="center"
+        android:textSize="50dp"></TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter first no:"
+        android:textSize="30dp"
+        android:id="@+id/t2"
+        android:layout_marginTop="280dp"></TextView>
+
+    <TextView
+        android:id="@+id/t3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="390dp"
+        android:text="Enter second no:"
+        android:textSize="30dp"></TextView>
+
+
+    <EditText
+        android:id="@+id/e1"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/t1"
+        android:layout_marginLeft="56dp"
+        android:layout_marginTop="163dp"
+        android:layout_toRightOf="@id/t2" />
+
+    <EditText
+        android:id="@+id/e2"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/t2"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="-55dp"
+        android:layout_toRightOf="@id/t3" />
+
+    <Button
+        android:id="@+id/b1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/t3"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="69dp"
+        android:text="Addition"></Button>
+
+    <Button
+        android:id="@+id/b2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/t3"
+        android:layout_marginLeft="95dp"
+        android:layout_marginTop="58dp"
+        android:layout_toRightOf="@id/b1"
+        android:text="Substraction"></Button>
+
+    <Button
+        android:id="@+id/b3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/b1"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="69dp"
+        android:text="Multiplication"></Button>
+
+    <Button
+        android:id="@+id/b4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/b2"
+        android:layout_marginLeft="75dp"
+        android:layout_marginTop="71dp"
+        android:layout_toRightOf="@id/b3"
+        android:text="Divition"></Button>
+
+
+</RelativeLayout>
